@@ -86,9 +86,10 @@ const Login = () => {
                 {/* Submit Button */}
                 <button
                     type="submit"
-                    className="mt-8 w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-xl text-lg font-medium transition-all shadow-md hover:shadow-lg"
+                    className="mt-8 w-full bg-indigo-600 hover:bg-intring;
+    role?: string;digo-700 text-white py-3 rounded-xl text-lg font-medium transition-all shadow-md hover:shadow-lg cursor-pointer"
                 >
-                    Submit
+                    Log In
                 </button>
             </form>
 
